@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif">
-<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f2a65a"/></marker></defs>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f2a65a"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c7a91"/></marker>
+</defs>
 <rect width="1200" height="720" fill="#ffffff"/>
 <text x="600" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#2b2d42">업무 위키 구조도 (페이지 이름은 가림)</text>
 <rect x="520" y="56" width="160" height="40" rx="20" fill="#2b2d42"/><text x="600" y="82" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">위키</text>
@@ -56,6 +59,9 @@
 <path d="M720,324 Q920,504 1120,324" fill="none" stroke="#8d99ae" stroke-width="2" stroke-opacity="0.75"/>
 <path d="M880,324 Q960,396 1040,324" fill="none" stroke="#8d99ae" stroke-width="2" stroke-opacity="0.75"/>
 <path d="M960,324 Q1040,396 1120,324" fill="none" stroke="#8d99ae" stroke-width="2" stroke-opacity="0.75"/>
+<path d="M880,324 Q600,576 320,324" fill="none" stroke="#6c7a91" stroke-width="2" stroke-opacity="0.75" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<path d="M880,324 Q640,540 400,324" fill="none" stroke="#6c7a91" stroke-width="2" stroke-opacity="0.75" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<path d="M880,324 Q760,432 640,324" fill="none" stroke="#6c7a91" stroke-width="2" stroke-opacity="0.75" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
 <circle cx="80" cy="300" r="22" fill="#7aa6f0" stroke="#fff" stroke-width="2"/><text x="80" y="306" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">S1</text>
 <circle cx="160" cy="300" r="22" fill="#7aa6f0" stroke="#fff" stroke-width="2"/><text x="160" y="306" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">S2</text>
 <circle cx="240" cy="300" r="22" fill="#7aa6f0" stroke="#fff" stroke-width="2"/><text x="240" y="306" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">S3</text>
@@ -73,7 +79,7 @@
 <g font-size="14" fill="#2b2d42">
 <text x="40" y="640" font-weight="700">읽는 법</text>
 <line x1="40" y1="664" x2="90" y2="664" stroke="#8d99ae" stroke-width="2"/><text x="100" y="669">실선: 두 페이지가 서로 링크</text>
-<line x1="330" y1="664" x2="380" y2="664" stroke="#f2a65a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/><text x="392" y="669">점선 화살표: 한쪽에서만 링크</text>
-<text x="40" y="696">S = 스트리머 · P = 협업사 · J = 업무 절차 · N = 숫자 · 페이지 14장 · 링크 31쌍 (2026-12-04 기준)</text>
+<line x1="330" y1="664" x2="380" y2="664" stroke="#f2a65a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/><text x="392" y="669">점선 화살표: 한쪽에서만 링크 (화살표 쪽이 가리켜지는 페이지)</text>
+<text x="40" y="696">S = 스트리머 · P = 협업사 · J = 업무 절차 · N = 숫자 · 페이지 14장 · 링크 34쌍 (2026-12-04 17시 기준)</text>
 </g>
 </svg>
